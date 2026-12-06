@@ -1,7 +1,7 @@
 ## Olá, meu nome é Pietro 👋
 
 - Sou estudante do curso técnico de Informática no IFRN-Mossoró
-- Estou sempre algo diferente
+- Estou sempre estudando algo diferente
 - Gosto de desafios e de criar coisas novas
 - Costumo programar em Python e HTML/CSS
 
