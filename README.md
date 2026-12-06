@@ -6,6 +6,8 @@
 - Estou sempre estudando algo diferente
 - Gosto de desafios e de criar coisas novas
 
+<hr>
+
 ### 💻 Linguagens e Tecnologias
 
 <img 
@@ -67,6 +69,7 @@
 
 <br/>
 <br/>
+<hr/>
 
 Atualmente, procuro por oportunidades de prática profissional de modo a expandir conhecimentos.
 
