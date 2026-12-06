@@ -1,4 +1,4 @@
-## Olá, meu nome é Pietro 👋
+## ❄️ Pietro Sousa
 
 - Sou estudante do curso técnico de Informática no IFRN-Mossoró
 - Estou sempre estudando algo diferente
