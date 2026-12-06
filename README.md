@@ -1,4 +1,13 @@
-## Hi there 👋
+## Olá, meu nome é Pietro 👋
+
+- Sou estudante do curso técnico de Informática no IFRN-Mossoró
+- Estou sempre algo diferente
+- Gosto de desafios e de criar coisas novas
+- Costumo programar em Python e HTML/CSS
+
+Atualmente, procuro por oportunidades de prática profissional de modo a expandir conhecimentos.
+
+Contato por email ou pelo Instagram.
 
 <!--
 **PietrSousa/pietrsousa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
